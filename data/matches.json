@@ -19,8 +19,8 @@
     "team_b_logo": null,
     "date": "2026-12-16T22:00:00+00:00",
     "location": "Complejo Tercer Tiempo",
-    "score_team_a": 0,
-    "score_team_b": 0,
-    "status": "scheduled"
+    "score_team_a": 13,
+    "score_team_b": 4,
+    "status": "completed"
   }
 ]
