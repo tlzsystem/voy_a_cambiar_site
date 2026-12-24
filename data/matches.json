@@ -22,5 +22,17 @@
     "score_team_a": 13,
     "score_team_b": 4,
     "status": "completed"
+  },
+  {
+    "id": 23,
+    "team_a": "Voy A Cambiar FC",
+    "team_b": "Tocornal FC",
+    "team_a_logo": "https://res.cloudinary.com/z5cxwrjc/image/upload/v1/media/images/voy_a_cambiar_y10re8",
+    "team_b_logo": "https://res.cloudinary.com/z5cxwrjc/image/upload/v1/media/images/tocornal_fc_m7a9jo",
+    "date": "2026-12-23T22:00:00+00:00",
+    "location": "Complejo Tercer Tiempo",
+    "score_team_a": 5,
+    "score_team_b": 9,
+    "status": "completed"
   }
 ]
